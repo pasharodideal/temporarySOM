@@ -1,10 +1,6 @@
-data/
-sets/
-pairs/
 results/
 env/
 .venv/
-*.parquet
 *.zip
 *.out
 *.err
@@ -12,8 +8,5 @@ env/
 __pycache__/
 .DS_Store
 .env
-choices/
-sets/
-pairs/
 solvers/
 *.safetensors

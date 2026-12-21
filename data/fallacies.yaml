@@ -1,0 +1,1762 @@
+# Fallacies: label standard
+
+- id: affirming_the_consequent
+  label: "Affirming the Consequent"
+  aliases:
+    - "Inductive Conversion"
+    - "Illicit Inductive Conversion"
+    - "Converse Error"
+    - "Confusion of Necessity or Sufficiency"
+    - "Affirmation of the Consequent"
+  definition: >
+    A formal logical fallacy is committed when, in the context of an indicative
+    conditional statement, it is stated that because the consequent is true, therefore
+    the antecedent is true.
+    It occurs when someone knowing "If P, then Q", sees that the result (Q) is true, and
+    wrongly concludes that the condition (P) must also be true. P being sufficient to
+    cause Q does not make P the only way Q can happen. Other conditions or causes can
+    bring about Q while P remains false.
+  examples:
+    - >
+      If an animal is a dog, then it has four legs. My cat has four legs. Therefore, my
+      cat is a dog.
+  counterexamples:
+    - >
+      In maths, a whole number is even if and only if it is divisible by 2. Because both
+      directions are true by definition, knowing a whole number is divisible by 2
+      validly proves it is even.
+    - >
+      If someone lives in San Diego, then they live in California. This person does not
+      live in California. Therefore, this person does not live in San Diego.
+  counterexample_notes: >
+    Because San Diego is in California, the person would live in San Diego if and
+    only if they also lived in California.
+
+- id: denying_the_antecedent
+  label: "Denying the Antecedent"
+  aliases:
+    - "The Inverse Error"
+    - "Fallacy of the Inverse"
+    - "Denial of the Antecedent"
+  definition: >
+    A formal logical fallacy where one takes an "if–then" statement, denies the "if"
+    part (the antecedent), and then wrongly concludes that the "then" part (the
+    consequent) must also be false.
+    An "if P, then Q" statement means P guarantees Q - not that P is the only way Q can
+    happen. Even when both premises are true, the conclusion doesn't automatically
+    follow because other factors could still trigger Q.
+  examples:
+    - >
+      If a whole number is 4, then it is an even number. This whole number is not 4.
+      Therefore, this whole number is not an even number.
+    - >
+      If it barks, it's a dog. This animal doesn't bark. Therefore, it's not a dog.
+  example_notes: >
+    It could be a mute dog or a puppy that hasn't barked yet.
+  counterexamples:
+
+- id: fallacy_of_four_terms
+  label: "The Fallacy of Four Terms"
+  aliases:
+    - "Equivocation"
+    - "Amphiboly"
+    - "Quaternio terminorum"
+  definition: >
+    A formal logical fallacy that takes a word or a grammatically ambiguous phrase that
+    is used in one sense in the first premise and a different sense in the second, then
+    treats the two as if they were the same thing.
+    This fallacy type could be characterised as an issue of the content of the argument
+    that alters the form, which makes the argument fail.
+    This ambiguity turns the 3 classical components of a standard syllogism into 4, like
+    so: All A are X (where X could be understood as Y as well), all Y are Z; therefore,
+    all A are Z.
+    While equivocation and amphiboly are both fallacies of ambiguity, equivocation
+    hinges on a word having multiple meanings, whereas amphiboly comes from ambiguous
+    sentence structure or grammar.
+  examples:
+    - >
+      Evolution is a theory. A theory is a speculation. Therefore, evolution is a
+      speculation.
+    - >
+      Nothing is better than eternal happiness. A ham sandwich is better than nothing.
+      Therefore, a ham sandwich is better than eternal happiness.
+  counterexamples:
+    - >
+      He's a free man now, and the software is free too, though in very different
+      senses, one legal and one financial.
+  counterexample_notes: >
+    The speaker uses "free" in two senses but flags that they're different and never
+    builds an argument that depends on treating them as the same.
+
+- id: intensional_fallacy
+  label: "Intensional Fallacy"
+  aliases:
+    - "Intensional"
+    - "The Hooded Man"
+    - "The Masked Man"
+    - "Illicit Substitution of Identicals"
+  definition: >
+    A formal logical fallacy where two terms that refer to the exact same object are
+    improperly substituted for one another inside a context involving belief, knowledge,
+    quotation, or necessity.
+    It occurs when an argument misapplies Leibniz’s law (the indiscernibility of
+    identicals), which states that if A and B are the exact same object, they share all
+    the same properties. While this holds true for objective physical facts (extensional
+    contexts), it fails when describing what someone thinks, knows, or believes
+    (intensional contexts).
+  examples:
+    - >
+      Priya told me she is looking forward to meeting her new colleague, Daniel Reyes, on
+      Monday. I happen to know Daniel Reyes is under investigation for fraud, so Priya
+      told me she is looking forward to meeting a potential criminal.
+  counterexamples:
+    - >
+      George Eliot wrote Middlemarch. George Eliot is Mary Ann Evans. Therefore, Mary
+      Ann Evans wrote Middlemarch.
+  counterexample_notes: >
+    The conclusion here is valid because writing a book is an objective fact, not a
+    belief state, swapping the names preserves the truth.
+
+- id: modal_fallacy
+  label: "Modal Fallacy"
+  aliases:
+    - "Misconditionalization"
+    - "Modal"
+    - "Modal Scope Fallacy"
+  definition: >
+    A formal logical fallacy in modal logic where a modal operator (like necessarily or
+    possibly) is placed in the wrong scope - typically turning a necessary conditional
+    truth into an unconditional necessary truth.
+    (A statement is considered necessarily true if and only if it is impossible for the
+    statement to be untrue and that there is no situation that would cause the statement
+    to be false.)
+  examples:
+    - >
+      Necessarily, if someone is a bachelor, they are unmarried. John is a bachelor.
+      Therefore, John is necessarily unmarried.
+  counterexamples:
+    - >
+      Necessarily, if something is a triangle, it has three sides. This shape is
+      necessarily a triangle (by definition in this system). Therefore, this shape
+      necessarily has three sides.
+    - >
+      Necessarily, if someone is a bachelor, they are unmarried. John is a bachelor.
+      Therefore, John is unmarried.
+  counterexample_notes: >
+    It drops the unwarranted necessity attribute on the conclusion.
+
+- id: quantifier_shift
+  label: "Quantifier Shift"
+  aliases:
+    - "Every and All"
+  definition: >
+    A formal logical fallacy where one swaps the order of a universal quantifier ("for
+    every") and an existential quantifier ("there exists"), changing what the statement
+    actually means. The Fallacy of Every and All turns on errors due to the order or
+    scope of the quantifiers “every” and “all” and “any.” In predicate logic, the
+    invalid shift looks like this: "For every x, there is some y related to it" → "There
+    is some single y related to every x".
+  examples:
+    - >
+      Everyone has a mother, so there must be one woman who is the mother of everyone.
+  counterexamples:
+  similar_to:
+    - modal_fallacy
+
+- id: undistributed_middle
+  label: "Undistributed Middle"
+  aliases:
+    - "Maldistributed Middle"
+  definition: >
+    A formal logical fallacy that describes a syllogistic argument that fails to
+    distribute the middle term over at least one of the other terms. Also called the
+    Fallacy of Maldistributed Middle.
+  examples:
+    - "All A are C. Premise 2: All B are C. Therefore, all A are B."
+    - "All dogs are mortal. Socrates is mortal. Therefore, Socrates is a dog."
+    - >
+      All horses are quadrupeds. All dogs are quadrupeds. Therefore, all dogs are
+      horses.
+  counterexamples:
+    - >
+      All men are mortal. All Greeks are men. Therefore, all Greeks are mortal.
+
+- id: accent_fallacy
+  label: "Accent Fallacy"
+  aliases:
+    - "Accentus"
+    - "Misleading Accent"
+    - "Prosody"
+    - "Accent"
+    - "Emphasis Fallacy"
+  definition: >
+    An informal logical fallacy of ambiguity where the meaning of a statement is altered
+    by changing which word or syllable receives vocal stress or written emphasis.
+  examples:
+    - "We should not speak ill of our FRIENDS."
+  example_notes: >
+    Stressing "friends" ("We should not speak ill of our friends"), then concluding
+    that the rule permits speaking ill of strangers or enemies.
+  counterexamples:
+    - "I never said that she stole my money."
+  counterexample_notes: >
+    In rhetoric, theater, or everyday speech, emphasizing different words in a
+    sentence often highlights emotional subtext without changing the underlying
+    logical claim. In "I never said she stole my money," stressing "I" implies
+    someone else said it; stressing "stole" implies she borrowed it.
+
+- id: accident
+  label: "Accident"
+  aliases:
+    - "Secundum Quid"
+    - "Sweeping Generalization"
+    - "Destroying the Exception"
+    - "Dicto Simpliciter ad Dictum Secundum Quid"
+  definition: >
+    An informal logical fallacy where someone applies a general rule to an exceptional
+    case that doesn't actually fit it.
+  examples:
+    - >
+      Cutting people with a knife is a crime, so surgeons should be arrested.
+    - >
+      Speeding is against the law, so the man rushing his wife to the hospital deserves
+      the same fine as anyone.
+    - "Most birds can fly, so penguins can fly too."
+  counterexamples:
+    - >
+      Cutting someone with a knife is generally harmful, so a surgeon operating in a
+      hospital shouldn't be treated like someone attacking a person on the street.
+    - >
+      Speeding is normally against the rules, but rushing someone with a severe medical
+      emergency to the hospital is a classic exception.
+    - >
+      Most birds can fly, yet applying that rule to penguins misses the obvious
+      exception.
+
+- id: ad_hoc_rescue
+  label: "Ad Hoc Rescue"
+  aliases:
+    - "Ad Hoc Fallacy"
+    - "No True Scotsman"
+  definition: >
+    An informal logical fallacy describing the situation when someone invents an
+    unsupported excuse or extra assumption on the spot just to save a claim or theory
+    from being proven wrong.
+  examples:
+    - >
+      Someone says a supplement stops colds, gets a cold anyway, and claims the pills
+      must have been "fake" or expired, with zero proof.
+    - >
+      A fortune teller or pundit predicts an event that doesn't happen and blames "bad
+      vibes" or "outside interference".
+  counterexamples:
+    - >
+      A: "A journalist publishes verifiable work under their name and submits to
+      editorial review." B: "Someone who publishes anonymous, unverifiable rumors on a
+      blog calls themselves a journalist." A: "That person isn't practicing journalism
+      by any standard definition. The definition existed before the counterexample
+      showed up."
+
+- id: ad_hominem
+  label: "Ad Hominem"
+  aliases:
+    - "Abusive Ad Hominem"
+    - "Against the Person"
+    - "Name Calling"
+    - "Circumstantial Ad Hominem"
+    - "Argumentum ad Hominem"
+    - "Argument Directed at the Person"
+    - "Poisoning the Well"
+    - "Faulty Motives"
+    - "Vested Interest"
+    - "Guilt by Association"
+    - "Tu Quoque Fallacy"
+    - "You Too"
+    - "Two Wrongs do Not Make a Right"
+    - "Association Fallacy"
+    - "Traitorous Critic"
+    - "Bulverism"
+    - "Appeal to Hypocrisy"
+    - "Two Wrongs Make a Right"
+  definition: >
+    An informal logical fallacy where someone tries to discredit a claim by attacking
+    the speaker's character, motives, or background instead of addressing the argument
+    itself. In some cases, it could be an irrelevant appeal to motive, as if exposing why
+    someone holds a view were enough to show that their reasoning is wrong. Similarly,
+    Guilt by Association is an Ad Hominem that targets the people an arguer is connected
+    with rather than the arguer's case.
+    Also, similarly, a Tu Quoque Fallacy is an Ad Hominem where someone dismisses an
+    argument or criticism by pointing out the speaker's own hypocrisy or inconsistent
+    behavior.
+    As well as Two Wrongs do Not Make a Right (or referred to sometimes as Two Wrongs Make a Right) - excusing your own wrongdoing on the
+    grounds that someone else did something wrong first.
+  examples:
+    - >
+      Of course you'd say that minimum wage should be raised. You've never run a
+      business in your life.
+    - >
+      How can we take your point on federal tax seriously when you're wearing those
+      terrible sneakers?
+    - >
+      Don't trust her research on quantum mechanics - she's been lying to her partner
+      for years.
+  counterexamples:
+    - >
+      You claim you saw the crash firsthand. Court records show you weren't in the state
+      that day.
+
+- id: genetic_fallacy
+  label: "Genetic Fallacy"
+  aliases: 
+    - "Fallacy of Origins"
+  definition: >
+    An informal logical fallacy that evaluates an argument on the basis of where it came
+    from: who said it, where it was published, what its history is. Good source, the
+    argument is treated as true. Bad source, it's treated as false. The argument's
+    actual merits never enter the conversation.
+    "Genetic" here refers to genesis, origin, not DNA. The fallacy is about judging the
+    birth of an idea, not its content.
+  examples:
+    - >
+      Rejecting a public smoking ban simply because Nazi Germany was an early pioneer of
+      anti-smoking laws.
+    - >
+      Dismissing a policy proposal out of hand because it came from an opposing
+      political party, without checking if it actually works.
+    - >
+      Claiming a scientific model is wrong - or right - just because of a quirky origin
+      story, like a scientist dreaming up an idea, rather than testing the data.
+  counterexamples:
+    - >
+      Auditing a study's methods and data because a sponsor had a financial stake -
+      using potential bias as a reason to inspect the evidence closely, not as a
+      substitute for disproving the findings.
+
+- id: anecdotal_evidence
+  label: "Anecdotal Evidence"
+  aliases:
+    - "Misleading Vividness"
+    - "Argument from Anecdote"
+  definition: >
+    An informal logical fallacy where someone uses a personal story or isolated example
+    to prove or disprove a broad claim. The usual format is "My uncle did X and it
+    worked for him, so X works".
+  examples:
+    - >
+      Saying smoking isn't harmful because a relative smoked for decades and lived into
+      their 90s.
+    - >
+      Claiming seat belts don't work because someone survived a crash after being
+      thrown clear.
+    - "Arguing global warming isn't real after experiencing an unusually cold winter."
+    - >
+      Deciding a software tool or diet doesn't work - or always works - based on one
+      friend's experience rather than broader testing or user data.
+  counterexamples:
+    - >
+      I've used this framework on three recent projects and hit the same documentation
+      gap every time. The specific issue is X, and here's what I tried. That isn't proof
+      the framework has this bug, but it's enough reason to take it seriously.
+    - >
+      Sharing a personal story alongside large-scale data to make statistics easier to
+      picture, rather than using the story to replace the data.
+  similar_to:
+    - converse_accident
+
+- id: anthropomorphism
+  label: "Anthropomorphism"
+  aliases:
+    - "the Disney Fallacy"
+    - "Walt Disney Fallacy"
+    - "The Pathetic Fallacy"
+  definition: >
+    An informal logical fallacy where someone attributes human emotions, intentions, or
+    traits to a non-human entity - such as an animal, inanimate object, natural
+    phenomenon, or abstract concept - and uses that false attribution as the basis for a
+    logical argument.
+    Similarly, the Pathetic Fallacy - a mistaken belief due to attributing peculiarly
+    human qualities to inanimate objects (but not to animals or plants). The fallacy is
+    caused by anthropomorphism.
+  examples:
+    - >
+      Arguing a drooping plant is "depressed" or a broken TV "refuses to work," instead
+      of looking at water levels or faulty wiring.
+    - >
+      Claiming "Lady Luck" rewards bold people like a moody partner, or that a storm is
+      "angry" at someone.
+  counterexamples:
+    - >
+      Deliberate fiction or metaphor: Calling a story character a "talking fox" or
+      describing a storm poetically in literature - where everyone knows it's
+      storytelling or figurative language, not a literal proof.
+    - >
+      Mechanical/statistical explanations: Explaining that a recommendation algorithm
+      suggested a video because of watch-time weights and click history, not because
+      it "likes" you.
+
+- id: appeal_to_authority
+  label: "Appeal to Authority"
+  aliases:
+    - "Ad Verecundiam"
+    - "Appeal to Unqualified Authority"
+    - "Appeal to False Authority"
+    - "False Authority"
+    - "Appeal to Accomplishment"
+  definition: >
+    An informal logical fallacy where someone claims something is true just because an
+    authority figure says so, rather than using evidence or sound reasoning. Authority
+    opinions are fallible - relying on them becomes fallacious when the person lacks
+    relevant expertise, consensus disagrees, or evidence is ignored.
+  examples:
+    - >
+      Believing a claim about aliens simply because an unnamed "high-ranking officer"
+      online supposedly said it.
+    - >
+      Linus Pauling won two Nobel Prizes. If he says vitamin C megadoses prevent colds,
+      that settles it.
+  counterexamples:
+    - >
+      Treating climate conclusions from bodies like the IPCC as strong evidence because
+      they synthesize peer-reviewed research within the field.
+
+- id: appeal_to_consequence
+  label: "Appeal to Consequence"
+  aliases:
+    - "Ad Consequentiam"
+    - "Consequence"
+    - "Wishful Thinking"
+    - "Desirability Bias"
+    - "Appeal to Consequences"
+  definition: >
+    An informal logical fallacy where someone argues a claim is true or false simply
+    because of the good or bad outcomes of believing it. Whether a consequence feels or
+    seems pleasant or unpleasant doesn't actually prove or disprove a statement's truth.
+    It can shape what we notice, how we read cues, and how we act or respond. Wanting a
+    claim to be true gives no reason to think that it is true.
+  examples:
+    - >
+      Betting a product will take off because you love the idea, while brushing off weak
+      market research.
+    - >
+      Ignoring nagging symptoms because you hope they'll clear up on their own rather
+      than seeing a doctor.
+  counterexamples:
+    - >
+      Launching a product while setting aside a fallback budget because early testing
+      shows mixed demand.
+    - >
+      Hoping a minor cold passes quickly while still booking a checkup if a fever sets
+      in.
+
+- id: appeal_to_emotion
+  label: "Appeal to Emotion"
+  aliases:
+    - "Ad Baculum"
+    - "Ad Misericordiam"
+    - "Appeal to Pity"
+    - "Appeal to Snobbery"
+    - "Appeal to the Stick"
+    - "Appeal to Vanity"
+    - "Appeal to Positive Emotion"
+    - "Argument from Outrage"
+    - "Appeal to Anger"
+    - "Appeal to Emotions"
+    - "Argumentum ad Passiones"
+    - "Scapegoating"
+    - "Scare Tactic"
+    - "Appeal to Fear"
+    - "Appeal to Force"
+    - "Appeal to Flattery"
+    - "Appeal to Spite"
+  definition: >
+    An informal logical fallacy where someone tries to win an argument by triggering
+    feelings like fear, pity, guilt, flattery - instead of giving relevant evidence or
+    logical reasons. It is a fallacy when it substitutes an emotional reaction,
+    irrelevant to the argument, for an argument about the facts.
+    Similarly, blaming an unpopular individual or group for a problem they did not cause
+    is scapegoating.
+    Also, similarly, treating intimidation of an opponent as a reason to accept your view
+    is a scare tactic.
+  examples:
+    - "You shouldn't fail my project—I've been so stressed out lately."
+    - "If you don't buy this security system, your family isn't safe."
+    - "Someone as sharp as you obviously sees why this plan works."
+  counterexamples:
+    - >
+      I feel anxious driving on the motorway in heavy fog, so let's wait until
+      visibility improves.
+    - >
+      Choosing a career or hobby because it brings you joy, because personal fulfillment
+      is part of the goal itself.
+
+- id: appeal_to_ignorance
+  label: "Appeal to Ignorance"
+  aliases:
+    - "Ad Ignorantiam"
+    - "Argument from Ignorance"
+  definition: >
+    An informal logical fallacy where someone claims a statement is true because it
+    hasn't been proven false, or false because it hasn't been proven true, simply due to
+    the lack of contrary evidence, and usually because strong, reliable evidence would be
+    expected if the claim were true (or false).
+  examples:
+    - "You can't prove ghosts don't exist, so they must be real."
+    - >
+      Nobody has proven there's life on other planets, so there definitely isn't any.
+  counterexamples:
+    - >
+      Criminal presumption of innocence: In court, a lack of proof of guilt supports
+      treating a defendant as not guilty. The legal system deliberately sets the burden
+      of proof on the prosecution rather than forcing the accused to prove they didn't
+      do it.
+    - >
+      If a train timetable lists every scheduled train and none runs after midnight,
+      concluding there is no midnight train makes sense because the list is meant to be
+      complete.
+    - >
+      Thorough investigation where clues would be obvious: If you search a small studio
+      flat thoroughly for a noisy parrot and find no feathers, droppings, cage, or
+      sound, concluding there isn't a parrot inside is reasonable.
+
+- id: appeal_to_money
+  label: "Appeal to Money"
+  aliases:
+    - "Ad Crumenum"
+    - "Argument to the Purse"
+  definition: >
+    An informal logical fallacy that assumes a claim is true or superior simply because
+    the speaker is wealthy or the subject involves more money.
+    The error is assuming that a higher price automatically means higher quality, or
+    that being wealthy makes someone a better person in ways that have nothing to do
+    with their wealth.
+  examples:
+    - "If you're so smart, why aren't you rich?"
+    - "He's a tech billionaire, so his diet and medical advice must be right."
+  counterexamples:
+    - >
+      She built a multi-billion-pound investment fund over thirty years, so her insights
+      on market risk management carry weight.
+    - >
+      This custom-built laptop costs more because it uses a higher-tier processor, more
+      RAM, and an aerospace-grade aluminium chassis.
+  counterexample_notes: >
+    The price reflects verifiable, objective differences in components rather than
+    serving as the sole proof of quality.
+
+- id: appeal_to_nature
+  label: "Appeal to Nature"
+  aliases:
+    - "Naturalistic"
+    - "Naturalistic Fallacy"
+    - "Hume’s Law"
+    - "Hume’s Guillotine"
+    - "Is-Ought Fallacy"
+  definition: >
+    An informal logical fallacy where someone jumps from purely descriptive statements
+    about how the world is to normative or moral conclusions about how the world ought
+    to be, without providing a bridging moral premise. It assumes something is good, right, 
+    or safe simply because it is "natural" - or that something is bad, wrong, or unsafe because it is
+    "unnatural". It treats "natural" as proof rather than evaluating actual evidence,
+    harm, or benefit.
+    In its broadest sense, the fallacy covers any unjustified move from an "is" statement to an
+    "ought" conclusion.
+  examples:
+    - >
+      Humans evolved to eat meat (is), therefore humans ought to eat meat (ought).
+    - >
+      A person has the biological instinct to have children, so they ought to have
+      children.
+    - "I only use herbal remedies because I avoid chemicals."
+  counterexamples:
+    - >
+      Arsenic, snake venom, poisonous mushrooms, earthquakes, and diseases are all
+      natural, yet clearly harmful or dangerous.
+    - >
+      Vaccines, antibiotics, eyeglasses, pacemakers, and clean running water are
+      human-made or modified, yet save lives and improve quality of life.
+    - >
+      John Searle argued that the factual statement "Jones promised to pay Smith five
+      dollars" logically entails "Jones ought to pay Smith five dollars," because the
+      social institution of promising inherently creates an obligation.
+    - >
+      Arthur Prior pointed out that from the factual premise "He is a sea captain," one
+      can logically deduce "He ought to do what a sea captain ought to do".
+    - >
+      Philippa Foot argued that factual needs - such as a houseplant needing water to
+      survive - naturally establish practical imperatives ("We ought to water it")
+      without requiring an arbitrary moral leap.
+
+- id: appeal_to_tradition
+  label: "Appeal to Tradition"
+  aliases:
+    - "Common Belief"
+    - "Common Practice"
+    - "Traditional Wisdom"
+    - "Appeal to Past Practice"
+    - "Appeal to Traditional Wisdom"
+    - "Ad Antiquitatem"
+    - "Appeal to Antiquity"
+  definition: >
+    An informal logical fallacy that claims an idea or practice is right or true simply
+    because it has been done for a long time. A long-standing practice may or may not
+    have good reasons behind it, but the fact that it has always been done is not, on
+    its own, enough to justify it.
+  examples:
+    - >
+      We've always used paper timesheets here, so we shouldn't switch to digital
+      tracking.
+    - >
+      Every man in my family has been a lawyer for generations, so it's the only right
+      career for me.
+    - >
+      Of course we should buy this brand of soap whenever we need soap. We have been
+      buying this brand of soap as far back as anyone can remember.
+  counterexamples:
+    - >
+      Keeping a spare tyre in the boot has helped drivers get out of jams for decades,
+      so it's a smart habit to keep.
+    - >
+      This bridge design has stood up to heavy traffic for eighty years because
+      engineers tested the loads and materials.
+  counterexample_notes: >
+    Points to measurable evidence rather than age alone.
+
+- id: bandwagon
+  label: "Bandwagon"
+  aliases:
+    - "Ad Novitatem"
+    - "Appeal to Popularity"
+    - "Appeal to Novelty"
+    - "Appeal to the People"
+    - "Ad Populum"
+    - "Ad Numerum"
+    - "Appeal to the Gallery"
+    - "Appeal to the Masses"
+    - "Appeal to the Mob"
+    - "Argument from Popularity"
+    - "Consensus Gentium"
+    - "Argumentum Consensus Gentium"
+    - "Mob Appeal"
+    - "Peer Pressure"
+    - "Appeal to Popular Opinion"
+    - "Appeal to Majority"
+  definition: >
+    An informal logical fallacy of relevance that claims a proposition is true, good, or
+    right simply because many people believe or do it.
+  examples:
+    - "Everyone else is going to a four-year university, so I should too."
+  counterexamples:
+    - >
+      In a democracy, arguing that a policy or candidate should win because the majority
+      voted for them is valid, as majority rule is the established mechanism for
+      deciding collective action.
+    - >
+      Concluding someone likely committed a crime because ten unrelated witnesses
+      independently reported the same event relies on the low probability of a
+      coordinated lie, not mere popularity.
+
+- id: broken_window_fallacy
+  label: "Broken Window Fallacy"
+  aliases:
+    - "Broken Windows"
+  definition: >
+    An informal logical fallacy where someone treats destruction or forced repair as a
+    net economic gain because they are counting the visible benefits of an event while
+    ignoring what the same resources would otherwise have done.
+  examples:
+    - >
+      A child breaks a shop window, and the owner pays a glazier to fix it. Claiming
+      this boosts the economy ignores that the owner would otherwise have spent that
+      money on new shoes or other goods, keeping total wealth unchanged.
+    - >
+      Arguing that a hurricane or wildfire is good for the local economy because
+      rebuilding creates construction jobs. Insurance payouts, savings, and tax dollars
+      are diverted from other uses just to get back to square one.
+    - >
+      Claiming war stimulates prosperity through defense and reconstruction spending,
+      overlooking the goods, services, and human capital diverted away from peaceful
+      production.
+    - >
+      Phones that wear out after two years are good for the economy. People keep buying
+      new ones.
+  counterexamples:
+    - >
+      In a deep recession with high unemployment and idle factories, a public spending
+      programme can raise output, because the workers and capital it uses were not
+      producing anything else. The alternative use of those resources was nothing.
+
+- id: cherry_picking
+  label: "Cherry Picking"
+  aliases:
+    - "Cover-up"
+    - "Ignoring Inconvenient Data"
+    - "Incomplete Evidence"
+    - "One-Sidedness"
+    - "Stacking the Deck"
+    - "Suppressed Evidence"
+    - "Disregarding Known Science"
+    - "Half Truth"
+    - "Hiding Information"
+  definition: >
+    An informal logical fallacy where someone highlights only data, quotes, or cases
+    that support their claim while ignoring relevant evidence that contradicts or
+    qualifies it. This fallacy usually occurs when the suppressed evidence or
+    information counts against one’s own conclusion.
+  examples:
+    - >
+      This winter was one of the coldest on record in our region. So much for global
+      warming.
+    - >
+      Measuring stock or policy performance starting from an unusually low trough to
+      exaggerate gains.
+    - >
+      Citing a handful of doctors who endorse a supplement while leaving out the vast
+      majority of studies or experts that find it ineffective or risky.
+  counterexamples:
+    - >
+      I'm not claiming this is the whole picture. Across the full dataset the effect is
+      small, but in this specific subgroup it's large and consistent, and that subgroup
+      is who the policy targets.
+
+- id: circular_reasoning
+  label: "Circular Reasoning"
+  aliases:
+    - "Petitio Principii"
+    - "Question Begging"
+    - "Begging the Question"
+    - "Circulus in Probando"
+    - "Circular Argument"
+    - "Circular"
+  definition: >
+    An informal logical fallacy where an argument's premise assumes the truth of its
+    conclusion instead of offering independent evidence, usually by supporting a claim
+    with the claim itself, dressed up in different words. The arguer is essentially
+    arguing by repeating the point.
+  examples:
+    - >
+      The book is reliable because everything in it is true. And we know everything in
+      it is true because the book says so, and the book is reliable.
+  counterexamples:
+    - "All bachelors are unmarried, because 'bachelor' means 'unmarried man'."
+
+- id: composition
+  label: "Composition"
+  aliases:
+    - "Error of Composition"
+  definition: >
+    An informal logical fallacy where someone infers that something is true of a whole
+    simply because it is true of one or all of its parts. It is the converse of the
+    Division Fallacy.
+  examples:
+    - >
+      Part(s) A of whole B has property Y. Therefore, whole B has property Y.
+    - >
+      This tire is made of rubber; therefore, the vehicle it belongs to is also made of
+      rubber.
+    - >
+      Sodium (Na) and chlorine (Cl) are both dangerous to humans; therefore, table salt
+      (NaCl) must also be dangerous.
+  counterexamples:
+    - "Every atom in this coin has mass; therefore, the coin has mass."
+    - >
+      Every book in this box is inside the library; therefore, the box of books is
+      inside the library.
+
+- id: confusing_an_explanation_with_an_excuse
+  label: "Confusing an Explanation with an Excuse"
+  aliases:
+  definition: >
+    An informal logical fallacy that occurs when someone mistakes an objective account
+    of why or how an event happened for a moral justification or defense of that event.
+  examples:
+    - >
+      Speaker: Research shows that individuals who commit violent crimes frequently have
+      histories of severe childhood trauma. Respondent: Plenty of people have bad
+      childhoods and don't hurt others. Stop excusing criminals.
+  counterexamples:
+    - >
+      He yelled a string of profanities in the quiet library because he has Tourette
+      syndrome.
+    - >
+      When you mention the company's financial losses, are you just explaining why
+      layoffs happened, or are you arguing that the layoffs were the right decision?
+
+- id: converse_accident
+  label: "Converse Accident"
+  aliases:
+    - "Hasty Generalization"
+    - "Overgeneralization"
+    - "Dicto Secundum Quid Ad Dictum Simpliciter"
+    - "Unrepresentative Generalization"
+    - "Jumping to Conclusions"
+    - "Specificity"
+    - "Unrepresentative Sample"
+    - "Biased Sample"
+    - "Biased Statistics"
+    - "Biased Generalizing"
+    - "Stereotyping"
+    - "Faulty Generalization"
+  definition: >
+    An informal logical fallacy in which a rule that applies only to an exceptional,
+    qualified, or atypical case is wrongly applied to all cases in general, the key
+    error being that it treats a conclusion drawn from too few cases as more certain
+    than the sample size can justify.
+    A sample gathered in a way that is likely to misrepresent the population makes any
+    generalization from it unreliable; this is known as an unrepresentative sample. If
+    relevant statistical evidence is left out or concealed, the error is called
+    Suppressed Evidence. Samples can be biased in many ways, for instance by
+    deliberately picking untypical members of the population.
+    Getting a larger sample size does not guarantee overcoming sampling bias.
+    Stereotypes work the same way: they are broad generalizations about people, objects,
+    or events that exaggerate and should not be read as literally true.
+  examples:
+    - >
+      People with glaucoma use medical marijuana and should be allowed to choose what
+      substances they use. Therefore, all people should be allowed to use marijuana.
+    - >
+      Morphine is beneficial for relieving severe pain in post-surgery patients.
+      Therefore, morphine is beneficial for everyone to take daily.
+  counterexamples:
+    - >
+      Someone claims, "All swans are white." You point to a single black swan in
+      Australia and conclude, "Not all swans are white."
+
+- id: division
+  label: "Division"
+  aliases:
+    - "Fallacy of Division"
+    - "Error of Division"
+  definition: >
+    An informal logical fallacy that occurs when one reasons that a property true of a
+    whole or a collective group must also be true of all or some of its individual
+    parts. It is the converse of the Composition Fallacy.
+  examples:
+    - "A brick wall is heavy, so a single brick must be heavy."
+    - >
+      It was an excellent investigative team, therefore every member of the team was an
+      excellent researcher.
+  counterexamples:
+    - "All men are mortal. Socrates is a man. Therefore, Socrates is mortal."
+    - >
+      All dogs belong to the Canidae family. My Doberman is a dog. Therefore, my
+      Doberman belongs to the Canidae family.
+    - >
+      My body is made of atoms. My arm is part of my body. Therefore, my arm is made of
+      atoms.
+
+- id: etymological_fallacy
+  label: "Etymological Fallacy"
+  aliases:
+  definition: >
+    An informal logical fallacy of ambiguity that occurs when someone argues that a
+    word’s historical or original root meaning is its only "true" meaning, and that its
+    modern, customary usage is therefore incorrect.
+  examples:
+    - >
+      Correcting someone who says "the hurricane decimated the town" by insisting that
+      decimate strictly means "to kill one in ten".
+    - >
+      Arguing that someone isn't "homophobic" because phobia comes from the Greek phobos
+      (irrational fear), and the person feels hatred or disgust rather than fear.
+    - >
+      Insisting that calling a friend "nice" is an insult because the word derives from
+      the Latin nescius, meaning "ignorant" or "foolish".
+  counterexamples:
+    - >
+      Reading a 17th-century text describing a cathedral as "awful" and understanding it
+      meant "awe-inspiring" rather than "terrible".
+    - >
+      Reading about the "Gay Nineties" and knowing it refers to the joyful 1890s rather
+      than sexual orientation.
+    - >
+      Explaining that unicycle means a one-wheeled vehicle because uni- means "one" is
+      accurate because the word's customary usage still matches its root.
+
+- id: fallacy_fallacy
+  label: "Fallacy Fallacy"
+  aliases:
+    - "Argument from Fallacy"
+    - "Argumentum ad Logicam"
+  definition: >
+    An informal logical fallacy where one is concluding that a claim is false because
+    the argument offered for it was flawed.
+  examples:
+    - >
+      P: “Sitting at a desk all day is bad for your back. My uncle did it for thirty
+      years and now he can barely stand up straight." R: "One relative isn't evidence.
+      That's anecdotal. So no, sitting is fine.”
+  counterexamples:
+    - >
+      You've given me three reasons and all three have problems. I'm not saying you're
+      wrong. I'm saying you haven't shown you're right, so I'm where I started.
+
+- id: false_analogy
+  label: "False Analogy"
+  aliases:
+    - "Improper Analogy"
+    - "Questionable Analogy"
+    - "Weak Analogy"
+    - "Faulty Comparison"
+    - "Wrong Analogy"
+  definition: >
+    An informal logical fallacy where someone assumes two things are alike in a specific
+    way just because they share other similarities - even when the comparison doesn't
+    actually support that conclusion.
+    The comparison fails because the two things differ in ways that matter: the features
+    they share are irrelevant or too weak to support the conclusion, or a more important
+    difference outweighs them.
+  examples:
+    - >
+      A house cat and a jaguar are both felines, so having a pet jaguar must be just
+      like having a pet cat.
+  counterexamples:
+
+- id: false_equivalence
+  label: "False Equivalence"
+  aliases:
+    - "False Balance"
+    - "Bothsidesism"
+    - "Moral Equivalence"
+  definition: >
+    An informal logical fallacy where one is treating two things as equivalent when they
+    differ in ways that matter to the argument.
+    It often takes the form of presenting two sides of a debate as if their evidence were
+    roughly equal, while hiding that one side's case is far weaker.
+    News coverage often does this to look impartial.
+  examples:
+    - >
+      Treating a late parking ticket or shoplifting a snack as equal to embezzling
+      millions because "both break the law".
+    - >
+      Giving equal weight to a fringe claim or discredited study alongside
+      well-established scientific evidence.
+    - "Equating a one-off heated argument with ongoing emotional abuse."
+  counterexamples:
+    - >
+      Comparing two major industrial spills or two minor household leaks to judge
+      cleanup costs or environmental impact.
+    - >
+      Weighing two peer-reviewed clinical trials against each other on effectiveness
+      and side effects, rather than pitting a trial against an anecdote.
+
+- id: false_cause
+  label: "False Cause"
+  aliases:
+    - "Questionable Cause"
+    - "Non Causa Pro Causa"
+    - "Non Causa"
+    - "Post Hoc Fallacy"
+    - "the Fallacy of Cum Hoc, Ergo Propter Hoc"
+    - "the Fallacy of Reversing Causation"
+    - "Correlation Is Not Causation"
+    - "Correlation-Causation Fallacy"
+    - "False Causality"
+    - "Post Hoc Ergo Propter Hoc"
+    - "Reversed Causation"
+  definition: >
+    An informal logical fallacy where someone assumes a cause-and-effect link between
+    two things without enough proof or when no real causal link exists.
+    B followed A, so A is assumed to have caused it.
+  examples:
+    - >
+      I started taking elderberry syrup in October. I didn't get a cold all winter. The
+      syrup works.
+    - >
+      Treating a statistical association as evidence of cause without ruling out
+      confounders, reverse causation, selection, or chance.
+    - "Wore lucky socks and won the match, so the socks caused the win."
+    - >
+      Washed the car right before it rained, so washing the car caused the rain.
+    - >
+      The rooster crows right before dawn, so the crowing makes the sun rise.
+  counterexamples:
+    - >
+      Infant mortality in the city dropped 22% in the two years after the water system
+      was overhauled. Follow-up studies traced the reduction to lower rates of
+      waterborne illness, which matched the specific contaminants the overhaul removed.
+      The timing is part of the argument, but the mechanism is separately shown.
+
+- id: false_dichotomy
+  label: "False Dichotomy"
+  aliases:
+    - "All-or-Nothing"
+    - "Bifurcation"
+    - "Either/Or"
+    - "Excluded Middle"
+    - "No Middle Ground"
+    - "False Dilemma"
+    - "Black-or-White"
+    - "Either-Or"
+    - "Either/Or Thinking"
+  definition: >
+    An informal logical fallacy framing a choice as two options when more exist.
+    A reasoner who unfairly presents too few choices and then implies that a choice must
+    be made among this short menu of choices is using the False Dichotomy.
+  examples:
+    - "You either support the new border policy, or you want open borders."
+  counterexamples:
+    - >
+      Either the light is on or it's off. If it's on, the bulb is working. If it's off,
+      either the bulb is out, the switch is off, or the power is down.
+
+- id: far_fetched_hypothesis
+  label: "Far-Fetched Hypothesis"
+  aliases:
+    - "Appeal to Probability"
+    - "Conspiracy Theory"
+    - "Far-fetched"
+    - "Conspiracy"
+  definition: >
+    An informal logical fallacy committed when someone offers an extreme, bizarre, or
+    highly improbable explanation for an event without first ruling out more ordinary,
+    probable explanations, and therefore violating Occam’s Razor - the problem-solving
+    principle that the explanation requiring the fewest unverified assumptions is
+    usually the right one. It usually takes this form: Event X occurs. Y (an improbable,
+    complex, or bizarre scenario) could theoretically cause X. Therefore, Y is the
+    correct explanation for X (while ignoring mundane causes A, B, and C).
+  examples:
+    - >
+      Claiming a mythical creature stole your missing keys instead of checking your coat
+      pockets or admitting you misplaced them.
+    - >
+      Insisting a historic event was staged by a secret cabal without ruling out
+      standard evidence and eyewitness records.
+  counterexamples:
+    - >
+      If your Wi-Fi drops, and you check your router logs to find unauthorized IP
+      addresses exfiltrating data, suspecting a cyberattack is an evidence-based
+      conclusion rather than a far-fetched leap.
+    - >
+      A detective rules out burglary, accident, and local suspects using forensic proof
+      before considering a complex cover-up.
+
+- id: irrelevant_conclusion
+  label: "Irrelevant Conclusion"
+  aliases:
+    - "Ignoratio Elenchi"
+    - "Ignoring a Refutation"
+    - "Missing the Point"
+    - "Beside the Point"
+    - "Non Sequitur"
+    - "Kettle Logic"
+  definition: >
+    An informal logical fallacy where an argument proves a point that misses the actual
+    issue being debated. Even if the premises support some conclusion, it isn't the
+    conclusion needed to settle the question at hand.
+  examples:
+    - "Arguing a wild animal isn't dangerous because it looks cute."
+    - >
+      Deflecting a complaint about leaving dishes in the sink by bringing up dirty
+      clothes on the floor.
+    - >
+      You're upset about a pay cut, but look how generous our dental and gym benefits
+      are!
+    - >
+      My client shouldn't be found guilty of fraud because they donate to charity and
+      coach youth soccer.
+  counterexamples:
+    - >
+      Courtroom defense: "Bank records show no money moved into my client's accounts,
+      and their signature isn't on any transfer forms, so they didn't commit fraud."
+      (Addresses guilt or innocence directly.)
+
+
+
+- id: lack_of_proportion
+  label: "Lack of Proportion"
+  aliases:
+    - "Exaggeration"
+  definition: >
+    An informal logical fallacy where a key step in an argument is given the wrong
+    weight: blown out of proportion, played down, or overlooked altogether. Exaggerating
+    turns a minor point into a major one; downplaying hides or minimises evidence that
+    matters.
+  examples:
+    - >
+      I heard a tourist was mugged in London last week, and there was a train derailment
+      in the UK last year. Therefore, visiting the UK is far too dangerous.
+    - >
+      Sure, the factory dumped toxic chemicals into the local river, killing thousands
+      of fish, but it only happened once and created ten new jobs - so it's really not a
+      big deal.
+    - >
+      Getting a parking ticket for being two minutes late is basically the exact same
+      thing as highway robbery.
+  counterexamples:
+    - >
+      A newly released medication causes severe liver failure in 15% of clinical trial
+      patients. Therefore, the drug is unsafe for general release.
+    - >
+      This 400-page history textbook contains two minor typographical errors in the
+      index, so it remains a reliable resource for students.
+
+- id: line_drawing_fallacy
+  label: "Line-Drawing Fallacy"
+  aliases:
+    - "Bald Man"
+    - "Heap"
+    - "Sorites"
+    - "Line-Drawing"
+    - "Continuum Fallacy"
+  definition: >
+    An informal logical fallacy committed when someone argues that there is no
+    meaningful difference between two things simply because a precise, non-arbitrary
+    boundary cannot be drawn between them. The fallacy treats a gradual spectrum as an
+    all-or-nothing choice: Either an exact, objective line can be drawn between X and Y,
+    or there is no real difference between X and Y. No exact line can be drawn between X
+    and Y. Therefore, X and Y are the same (or the distinction is meaningless).
+  examples:
+    - >
+      Losing one hair doesn't make a man bald, and losing one more doesn't either. Since
+      there is no exact number of hairs where baldness begins, nobody is actually bald.
+    - >
+      No one can point to the exact second or blow where legitimate self-defense becomes
+      excessive force, so we cannot call any use of force excessive.
+    - >
+      You can't name the exact millimeter that separates 'short' from 'tall,' so the
+      words 'short' and 'tall' have no real meaning.
+  counterexamples:
+    - >
+      There is no real difference in nutritional value between white sugar and raw brown
+      cane sugar, even though people treat them as distinct categories.
+
+- id: loaded_question
+  label: "Loaded Question"
+  aliases:
+    - "Many Questions"
+    - "Complex Question"
+  definition: >
+    An informal logical fallacy that sneaks an unproven or controversial assumption into
+    a question so that any direct answer traps you into agreeing with it.
+    The question is worded so that it takes a disputed answer for granted.
+  examples:
+    - "Have you stopped cheating on exams?"
+    - "Why is your department so resistant to accountability?"
+  counterexamples:
+    - >
+      Your report concludes the launch should be delayed. What's the main reason?
+
+- id: middle_ground
+  label: "Middle Ground"
+  aliases:
+    - "Golden Mean"
+    - "False Compromise"
+    - "Argument to Moderation"
+    - "Argumentum Ad Temperantiam"
+  definition: >
+    An informal logical fallacy where one is assuming the truth must lie halfway between
+    two positions, simply because those are the two positions on offer.
+  examples:
+    - >
+      Person A says the daytime sky is blue; Person B says it is yellow. In conclusion,
+      the sky must be green because it lies between blue and yellow.
+    - >
+      Splitting the difference between the scientific consensus (roughly 4.5 billion
+      years) and young-Earth creationism (6,000 years) to conclude the Earth is "a few
+      million years old".
+    - >
+      Splitting the difference between medical evidence and misinformation led to things
+      like "light" cigarettes (which carry similar health risks to regular ones).
+  counterexamples:
+    - >
+      Splitting limited funds between two legitimate departments (e.g., marketing and
+      product development) is a sound management decision based on competing priorities,
+      not a logical error.
+    - >
+      Aristotle’s concept of the "Golden Mean" argues that virtues like courage are a
+      desirable middle state between cowardice and recklessness.
+
+- id: nirvana_fallacy
+  label: "Nirvana Fallacy"
+  aliases:
+    - "Perfectionist"
+    - "Perfect Solution"
+  definition: >
+    An informal logical fallacy where one is rejecting a workable option because it
+    falls short of a perfect one that is not actually available.
+  examples:
+    - >
+      Why learn Spanish from an app? You'll never sound like a native speaker.
+  counterexamples:
+    - >
+      Ours catches 70%. The vendor's catches 95% at about the same cost and we can have
+      it in six weeks. I don't think we should ship ours.
+
+- id: obscurum_per_obscurius
+  label: "Obscurum per Obscurius"
+  aliases:
+  definition: >
+    An informal logical fallacy where one is explaining something obscure or mysterious
+    by something that is even more obscure or more mysterious.
+  examples:
+    - >
+      Vague "energy" explanations: "Why don't you trust him?" "His aura is projecting a
+      field of subtle, negative luminous radiation."
+    - >
+      Circular-feeling tech buzzwords: "Why is the app lagging?" "Because the
+      asynchronous paradigm is desynchronizing the emergent heuristic throughput."
+  counterexamples:
+    - >
+      Explaining a "bad vibe" concretely: "He kept interrupting people and checking his
+      phone while we talked, which made me feel brushed off."
+    - >
+      Explaining a laggy app clearly: "The app is trying to load too much data at once
+      while your connection is weak, so the screen freezes."
+
+- id: oversimplification
+  label: "Oversimplification"
+  aliases:
+    - "Causal Oversimplification"
+    - "Fallacy of the Single Cause"
+  definition: >
+    An informal logical fallacy where a complex issue, outcome, or choice is boiled down
+    to a single cause or rigid rule while ignoring other important factors.
+    If the oversimplification also presents a minor cause as the main one, the reasoning
+    commits the False Cause fallacy as well.
+  examples:
+    - "Either you work 60 hours a week or you don't care about your career."
+  counterexamples:
+    - >
+      Poor sleep is a major reason I feel foggy today, though skipping lunch and staring
+      at screens all morning probably didn't help.
+
+- id: red_herring
+  label: "Red Herring"
+  aliases:
+    - "Fallacy of Irrelevance"
+    - "Appeal to Worse Problems"
+    - "Relative Privation"
+  definition: >
+    An informal logical fallacy where someone introduces an irrelevant or distracting
+    point to steer a conversation away from the original issue. It can be used
+    intentionally or unintentionally to dodge a point or mislead an audience.
+    The name comes from a strong-smelling smoked fish, said to have been dragged across
+    a misleading trail to throw hunting dogs off the scent. In the same way, the
+    argument wanders onto a side issue and pulls the reasoner away from the information
+    that actually matters.
+  examples:
+    - >
+      A: "The budget proposal cuts after-school programs by 30%. Kids who use those
+      programs have measurably better outcomes." B: "Speaking of kids, have you seen
+      what's happening in schools with cell phones? Teachers are losing control of
+      classrooms."
+  counterexamples:
+    - >
+      A: "We should redirect these funds from transit to road repairs." B: "Before we
+      decide that, we should look at how transit ridership affects road wear. If fewer
+      buses means more cars, the road repair costs could go up faster than the savings
+      from cutting transit."
+
+- id: reification
+  label: "Reification"
+  aliases:
+    - "Hypostatization"
+    - "Misplaced Concreteness"
+    - "Concretism"
+  definition: >
+    An informal logical fallacy of ambiguity that occurs when an abstract concept or
+    hypothetical construct is treated as if it were a concrete, physical entity or a
+    real event with agency.
+    It frequently arises from confusing a model or measurement with reality
+    itself—summarized by the phrase "the map is not the territory". While reification is
+    normal in literature and everyday figures of speech, it becomes a logical fallacy
+    when someone builds a literal argument on the assumption that an abstraction has
+    physical properties or conscious intent.
+  examples:
+    - >
+      Saying "the economy demands sacrifices" or "the market decided to punish us,"
+      treating collective human actions and data as a single being making choices.
+    - >
+      Treating a map border or statistical model as identical to real-world ground and
+      behavior.
+  counterexamples:
+    - >
+      Poetic or deliberate figurative speech: Saying "the thunder was angry" or "time
+      slipped away" is fine as a metaphor or figure of speech when no one claims thunder
+      has emotions or time is a physical object you can hold.
+
+- id: slippery_slope
+  label: "Slippery Slope"
+  aliases:
+    - "Domino"
+    - "Thin End of a Wedge"
+    - "Camel’s Nose in the Tent"
+  definition: >
+    An informal logical fallacy where someone claims a small first step will inevitably
+    trigger a chain of events leading to an extreme or undesirable outcome, without
+    solid evidence.
+    It often ignores middle ground and assumes a sharp shift from one category to
+    another.
+  examples:
+    - >
+      If we allow civil unions, marriage will be next. Then polygamy. Then people
+      marrying their pets. Where does it stop?
+    - >
+      If we lower the legal drinking age, soon ten-year-olds will be getting drunk in
+      bars.
+  counterexamples:
+    - >
+      If we cut the minimum staffing requirement on pediatric units by half, we should
+      expect medication errors to rise. Every study of nurse-to-patient ratios shows a
+      measurable increase in adverse events past a certain threshold, and we'd be below
+      it.
+
+- id: special_pleading
+  label: "Special Pleading"
+  aliases:
+    - "Double Standard"
+  definition: >
+    An informal logical fallacy where someone claims an unjustified exception to a
+    general rule or principle or doesn’t apply his or her principles consistently.
+  examples:
+    - >
+      A: "Anyone who misses a deadline should have it noted in their review. That's what
+      accountability means." B: "You missed the Q3 filing by a week." A: "That was
+      different. I had a lot going on that month."
+  counterexamples:
+    - >
+      Allowing adults to vote or buy certain items while restricting young children
+      isn't special pleading when backed by clear, relevant criteria like legal age and
+      capacity.
+
+- id: straw_man
+  label: "Straw Man"
+  aliases:
+    - "Refutation by Caricature"
+    - "Caricaturization"
+    - "Appeal to Ridicule"
+    - "Strawman"
+  definition: >
+    An informal logical fallacy where someone twists, exaggerates, or oversimplifies an
+    opponent's real argument into an easier target to knock down. It is often like
+    "putting words in one's mouth".
+    It usually works like this: Taking a specific, often nuanced claim and replacing it
+    with a distorted, extreme, or oversimplified version; and then attacking that
+    distorted version and acting as if the original claim is defeated.
+  examples:
+    - >
+      A: "I think we should have stricter regulations on emissions from coal plants." B:
+      "So you want to shut down the entire energy sector and leave people freezing in
+      the dark? That's insane."
+  counterexamples:
+    - >
+      A: "The free market solves most problems." B: "If we take that seriously, that
+      markets solve most problems, then we'd expect things like pollution and public
+      health crises to resolve on their own, which they historically haven't."
+
+- id: misrepresentation
+  label: "Misrepresentation"
+  aliases:
+    - "Contextomy"
+    - "Quoting out of Context"
+    - "Out of Context"
+    - "Misquoting"
+    - "Distortion of Evidence"
+  definition: >
+    An informal logical fallacy where someone presents facts, evidence, data, or a
+    source's words in a distorted way, so that they appear to say or show something
+    they do not. The distortion can come from quoting selectively, removing context,
+    overstating or reversing a study's findings, or restating a fact inaccurately. It
+    differs from a Straw Man, which distorts an opponent's argument in order to attack
+    it; Misrepresentation distorts the information an argument relies on.
+  examples:
+    - >
+      A movie critic writes, "The special effects were dazzling, though the plot was
+      completely incoherent." The poster quotes the critic as saying the film was
+      "...dazzling..." to present the review as positive.
+    - >
+      A study reports that a supplement reduced symptoms in 20% of participants. An
+      advert for it says the supplement is "scientifically proven to cure symptoms".
+    - >
+      A paper finds rapid ice loss in West Antarctica and a small gain in one region of
+      East Antarctica. A blog post summarises it as "New study: Antarctic ice is
+      growing".
+    - >
+      The minister said tax rises "may be needed in some sectors". The headline reads:
+      "Minister announces tax rises".
+  counterexamples:
+    - >
+      The critic praised the dazzling special effects but called the plot incoherent,
+      so the review is mixed.
+    - >
+      The paper found that ice gains in part of East Antarctica are far smaller than the
+      losses in West Antarctica, so the continent is losing ice overall.
+    - >
+      The minister did not rule out tax rises, saying they may be needed in some sectors,
+      but did not say which.
+  similar_to:
+    - straw_man
+    - cherry_picking
+
+- id: subjectivist_fallacy
+  label: "Subjectivist Fallacy"
+  aliases:
+    - "Subjectivist"
+    - "Relativist"
+  definition: >
+    An informal logical fallacy that occurs when someone claims an objective fact is
+    true for one person or group, but false for another. It relies on violating the law
+    of noncontradiction by treating a universal truth as a matter of personal
+    perspective.
+  examples:
+    - >
+      Smoking causes lung cancer for most people, but that isn't true for me.
+  counterexamples:
+    - "This room feels cold to me, even though it feels warm to you."
+    - >
+      Running a marathon takes over four hours for me, though it takes under three hours
+      for elite runners.
+
+- id: unfalsifiability
+  label: "Unfalsifiability"
+  aliases:
+    - "Untestability"
+  definition: >
+    An informal logical fallacy committed when someone makes a claim that is impossible
+    to prove false, often treating that immunity to disproof as evidence that the claim
+    is true.
+  examples:
+    - >
+      Everyone is secretly motivated purely by selfishness; when someone acts
+      charitably, they are just doing it to feel good about themselves.
+    - >
+      This herbal charm cures all illnesses, provided you truly believe in it.
+    - >
+      The lack of evidence for the cover-up only proves how powerful and thorough the
+      conspirators are.
+  counterexamples:
+    - "All swans are white."
+    - "Water boils at 100 degrees Celsius at standard sea-level pressure."
+
+- id: availability_heuristic
+  label: "Availability Heuristic"
+  aliases:
+    - "Availability Bias"
+  definition: >
+    A cognitive bias that functions like a mental shortcut where you judge how likely,
+    frequent, or important something is based on how easily examples come to mind. 
+  examples:
+    - >
+      A manager passes over a top-performing employee because of one vivid past mistake.
+    - >
+      A: "I'm driving. There were two crashes in the news this month." B: "Out of how
+      many flights?" A: "No idea. But I can name both plane crashes."
+  counterexamples:
+    - >
+      I'm avoiding that particular carrier. Three of their aircraft were grounded this
+      year and the regulator has an open investigation.
+
+- id: confirmation_bias
+  label: "Confirmation Bias"
+  aliases:
+  definition: >
+    A cognitive bias where one searches for, interprets, favors, and recalls information
+    in a way that confirms their existing beliefs or hypotheses while giving less weight
+    to contradicting evidence. It can distort decisions in everyday life, science,
+    medicine, and investigations by making people overconfident in what they already
+    think.
+  examples:
+    - >
+      Following social-media accounts or reading articles that match your views and
+      ignoring opposing perspectives or algorithmic counter-signals.
+    - >
+      A detective or doctor latching onto an early theory and focusing mainly on clues
+      or symptoms that fit it.
+  counterexamples:
+    - >
+      Asking neutral or two-sided questions (such as comparing pros and cons) rather
+      than leading questions.
+    - >
+      Testing a belief by looking for strong arguments or studies that could prove you
+      wrong.
+    - >
+      Weighing alternative explanations before settling on a conclusion, as in careful
+      scientific testing or differential diagnosis.
+    - >
+      Checking full articles, original sources, and counterarguments instead of stopping
+      at headlines or familiar summaries.
+  similar_to:
+    - availability_heuristic
+
+- id: gamblers_fallacy
+  label: "Gambler's Fallacy"
+  aliases:
+    - "Monte Carlo Fallacy"
+  definition: >
+    A cognitive bias founded in the mistaken belief that past outcomes affect the
+    probability of future independent random events - making an outcome feel "due" to
+    balance things out. It often wrongly assumes that a sequence of trials carries a
+    memory that favors or disfavors future results.
+  examples:
+    - >
+      Picking numbers that haven't come up in months because they feel "overdue," even
+      though every draw is independent.
+    - >
+      Our last three product launches all flopped. The next one is basically guaranteed
+      to land; we're due for a win.
+    - >
+      Selling a stock or fund solely because it has risen for several months in a row.
+    - >
+      Assuming a loan applicant is less likely to get approved just because the last
+      four applications were approved.
+  counterexamples:
+    - >
+      Our last three launches flopped, and when we dug in, all three failed for the same
+      fixable reason. We fixed it, so the next one has genuinely better odds.
+    - >
+      Drawing cards from a deck without replacing them changes the probabilities of
+      remaining cards; a run of red cards really does leave fewer red cards in the deck.
+    - >
+      Walking into a room just as someone rolls a double six on dice and concluding they
+      must have been rolling for a long time because rolling it on the first try is
+      unlikely.
+    - >
+      A tired goalkeeper, a sore pitcher's arm, or shifting weather in sports can
+      genuinely affect future performance - unlike a coin or wheel with no memory.
+
+- id: sunk_cost_fallacy
+  label: "Sunk Cost Fallacy"
+  aliases:
+    - "Sunk Cost"
+    - "Concorde Fallacy"
+  definition: >
+    A cognitive bias where people keep investing time, money, or effort into something
+    just because they already have done so - even when quitting or changing course makes
+    more sense going forward. It often stems from loss aversion, personal
+    accountability, and an overly optimistic view of future success.
+  examples:
+    - >
+      British and French governments kept funding the supersonic jet long after rising
+      costs meant it wouldn't turn a profit, partly because so much had already been
+      spent.
+    - >
+      A team keeps pouring budget into a struggling product to avoid admitting a mistake
+      or "wasting" earlier work.
+  counterexamples:
+    - >
+      A company shuts down a software build early after new market data shows low
+      demand, focusing budget on a better opportunity instead.
+    - >
+      A worker switches industries after ten years because a new path offers much better
+      future prospects, treating past experience as a lesson rather than a trap.
+
+- id: survivorship_bias
+  label: "Survivorship Bias"
+  aliases:
+  definition: >
+    A cognitive bias where one draws conclusions from the things that made it through
+    while ignoring the ones that didn't. It is what happens when you study the winners
+    (winning strategies, traits) and forget the losers were ever in the race.
+  examples:
+    - >
+      Three of the richest founders dropped out of college, so dropping out to chase
+      your startup is a smart bet.
+    - >
+      Military engineers saw heavy bullet damage on returning bombers and wanted to
+      reinforce those spots.
+  example_notes: >
+    Statistician Abraham Wald pointed out that planes hit in other spots didn't make
+    it back at all, so those unhit areas needed armour most.
+  counterexamples:
+    - >
+      Researchers track every participant who started a treatment - including those who
+      dropped out or had bad outcomes - rather than only analysing people who finished.
+
+- id: berksons_paradox
+  label: "Berkson's Paradox"
+  aliases:
+    - "Berkson's Bias"
+    - "Berkson's fallacy"
+    - "self-selection"
+  definition: >
+    A statistical phenomenon and fallacy of selection bias where two independent or
+    positively correlated traits appear negatively correlated within a filtered sample.
+    This happens because individuals lacking both traits are excluded from the observed
+    group.
+    The mechanism: To enter the observed group, a subject must meet a certain threshold
+    by having Trait A, Trait B, or both.
+    The illusion: Because subjects with neither trait are never seen in that
+    environment, anyone lacking Trait A must have a high amount of Trait B just to
+    qualify. This creates the false impression that having one trait makes you less
+    likely to have the other.
+    The core difference lies in who or what drives the selection: self-selection happens when 
+    individuals actively choose to participate, while Berkson's bias happens when an external 
+    filter (like hospital admission) selects subjects based on two independent factors.
+  examples:
+    - >
+      Every genuinely talented person we hire coasts. The hard workers here are the ones
+      with less raw ability. Talent makes people lazy.
+  counterexamples:
+    - >
+      Across every car model sold last year, not just the ones we stock, engine power
+      and fuel economy trade off against each other. That trade-off is physical, and it
+      holds in the full catalog.
+
+- id: ecological_fallacy
+  label: "Ecological Fallacy"
+  aliases:
+  definition: >
+    Concluding something about an individual from a statistic that describes the group
+    they belong to. It happens when you assume a pattern or average for a whole group
+    applies to an individual inside that group. In statistics, group-level
+    ("ecological") relationships often hide within-group differences or even reverse
+    when you zoom in on individuals.
+  examples:
+    - >
+      Our enterprise customers spend four times what small-business customers spend.
+      This lead is an enterprise account, so it's worth four times as much. Give it to
+      the senior rep.
+  counterexamples:
+    - >
+      Average household income in the district is £90,000, up from £70,000 five years
+      ago. We're opening a second store there.
+
+- id: misleading_average
+  label: "Misleading Average"
+  aliases:
+  definition: >
+    Reporting a mean that hides a skewed distribution, so the average ends up describing
+    almost nobody in the data.
+    A misleading average happens when a single summary number (usually the mean) hides
+    skewed data, outliers, or subgroup differences, making a "typical" case look very
+    different from reality. 
+  examples:
+    - "Average salary at this company is $145,000. We pay extremely well."
+    - >
+      If nine people earn £25,000 and one billionaire earns £100 million, the mean
+      salary is around £10 million - far above what almost anyone actually makes.
+  example_notes: >
+    The median (£25,000) shows the typical person much better.
+  counterexamples:
+    - >
+      Average revenue per customer is $145. We have 10,000 customers, so we should plan
+      for roughly $1.45 million.
+
+- id: p_hacking
+  label: "P-Hacking"
+  aliases: 
+    - "Data Dredging"
+  definition: >
+    Running analyses until one crosses the significance threshold, then reporting that
+    one as though it were the only test.
+  examples:
+    - >
+      The new checkout flow showed no overall lift. But among mobile users in Canada on
+      weekends, conversion rose 4 percent, p = 0.03. Ship it.
+  counterexamples:
+    - >
+      We registered one primary outcome and the exact analysis before collecting data.
+      It came in at p = 0.02. We also ran fifteen subgroup analyses afterward and
+      reported all fifteen, flagged as exploratory and uncorrected.
+
+- id: base_rate_fallacy
+  label: "Base Rate Fallacy"
+  aliases:
+    - "The Prosecutor’s Fallacy"
+  definition: >
+    Reading a test result or a piece of evidence without accounting for how common the
+    thing being tested for actually is.
+    Similarly, the prosecutor's fallacy is a specific courtroom version of the base rate
+    fallacy (and also involves flipping conditional probabilities).
+  examples:
+    - >
+      The screening test is 99% accurate and mine came back positive. So I almost
+      certainly have it.
+  counterexamples:
+    - >
+      We only run this test on patients who already have the symptom triad. In that
+      group, roughly 1 in 20 turns out to have the disease. A positive result here is
+      worth acting on.
+
+- id: regression_to_the_mean
+  label: "Regression to the Mean"
+  aliases:
+    - "Regression"
+    - "The Regression Fallacy"
+  definition: >
+    Extreme results tend to be followed by ordinary ones for purely statistical reasons,
+    and that drift gets mistaken for an effect.
+  examples:
+    - >
+      As Daniel Kahneman famously noted with flight instructors, cadets praised after a
+      great maneuver often did worse next time, while those yelled at after a bad one
+      often improved. The instructors saw a real pattern, but wrongly credited scolding
+      or blamed praise instead of natural swings in luck and skill.
+    - >
+      A student who crams with a new study method and gets an unusually high score may
+      get a lower, more typical score on the next test.
+  counterexamples:
+    - >
+      We took the 200 patients with the highest blood pressure and randomly assigned
+      half to the new drug and half to placebo. Both groups improved. The drug group
+      improved by 14 points more.
+  counterexample_notes: >
+    Everyone in the study was selected for an extreme reading, so everyone drifted
+    back toward normal, including the placebo group. Because both arms were selected
+    the same way, the drift affects both equally and cancels out of the comparison.
+    What's left is the 14-point difference. This is, largely, why control groups
+    exist.
+
+- id: simpsons_paradox
+  label: "Simpson's Paradox"
+  aliases:
+  definition: >
+    A pattern that holds in every subgroup can reverse once the subgroups are pooled, so
+    the combined number tells the opposite story.
+  examples:
+    - >
+      A new drug looks like it has a higher recovery rate overall than a standard
+      treatment, yet the standard treatment wins in both mild and severe cases.
+  example_notes: >
+    Why it happened: Suppose the new drug is given mostly to mild cases (where
+    recovery is already likely), while the standard treatment is given mostly to
+    severe cases.
+  counterexamples:
+    - >
+      Overall, the drug beat placebo. But among patients who stuck with the full course,
+      placebo did better, and among patients who dropped out, placebo did better too. So
+      the drug is actually worse.
+  counterexample_notes: >
+    Here the aggregate is the trustworthy number and the subgroups are the trap.
+    Sticking with the course is not a fixed characteristic patients walked in with.
+    It's an outcome, partly caused by how the drug made them feel. Splitting on it
+    breaks the randomisation that made the comparison fair and can flip the sign for
+    no real reason.
+
+- id: texas_sharpshooter
+  label: "Texas Sharpshooter"
+  aliases:
+    - "Sharpshooter’s"
+    - "Sharpshooter’s Fallacy"
+  definition: >
+    Finding a pattern in the data first, then presenting it as the thing you set out to
+    test.
+  examples:
+    - >
+      A supplement maker tests 50 health markers, sees a small improvement in just one,
+      and markets the pill as a proven fix for that issue while ignoring the other 49.
+    - >
+      Someone reads a centuries-old, vague prophecy and matches a line to a modern
+      event. Out of hundreds of broad guesses, a few are bound to look like a hit by
+      chance.
+    - >
+      We tested the redesigned checkout page. Conversions among returning mobile users
+      in Canada rose 12%, and the result is statistically significant. The redesign
+      works.
+  example_notes: >
+    The redesign may well work, but this result is not evidence of it. "Returning
+    mobile users in Canada" is a slice nobody named in advance. It was picked
+    because it won.
+  counterexamples:
+    - >
+      Before looking at the data, a researcher states the exact hypothesis, variables,
+      and threshold for success.
+    - >
+      A pattern found in one dataset is tested again on a brand-new sample, and the same
+      effect holds up.
+    - >
+      Random clusters rarely repeat cleanly on unseen data; replication shows the signal
+      isn't just a one-off fluke.
+    - >
+      Last quarter's exploratory sweep flagged one segment. We wrote down the
+      prediction, ran a fresh test on new traffic this quarter, and it held.
