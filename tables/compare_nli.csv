@@ -1,0 +1,6 @@
+measure,texts,SOM,NLI,SOM − NLI (95% CI),reliable?
+Touché 1: Fallacy Detection (macro-F1),233,0.729,0.354,+0.375 (+0.296 to +0.456),yes
+Touché 2: type among 8 (macro-F1),115,0.765,0.338,+0.428 (+0.325 to +0.527),yes
+MAFALDA: Fallacy Detection (macro-F1),200,0.571,0.493,+0.078 (-0.024 to +0.178),no
+MAFALDA: type ranked first,137,0.555,0.058,+0.496 (+0.401 to +0.584),yes
+MAFALDA: type in the top 3,137,0.774,0.197,+0.577 (+0.474 to +0.657),yes

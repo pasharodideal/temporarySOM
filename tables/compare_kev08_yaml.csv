@@ -1,0 +1,8 @@
+measure,texts,SOM,Kev-0.8B,SOM − Kev-0.8B (95% CI),reliable?
+YAML: Fallacy Detection (macro-F1),241,0.399,0.662,-0.262 (-0.330 to -0.191),yes
+Counterexamples: false alarms (lower is better),104,0.962,0.510,+0.452 (+0.346 to +0.558),yes
+Examples: flagged as fallacy,137,0.985,0.832,+0.153 (+0.088 to +0.226),yes
+Trained types (45 cards): ranked first,102,0.480,0.216,+0.265 (+0.157 to +0.392),yes
+Trained types (45 cards): in the top 3,102,0.647,0.402,+0.245 (+0.108 to +0.382),yes
+Untrained types (65 cards): ranked first,35,0.143,0.086,+0.057 (-0.086 to +0.172),no
+Untrained types (65 cards): in the top 3,35,0.429,0.171,+0.257 (+0.057 to +0.429),yes

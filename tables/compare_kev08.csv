@@ -1,0 +1,6 @@
+measure,texts,SOM,Kev-0.8B,SOM − Kev-0.8B (95% CI),reliable?
+Touché 1: Fallacy Detection (macro-F1),233,0.729,0.361,+0.368 (+0.291 to +0.445),yes
+Touché 2: type among 8 (macro-F1),115,0.765,0.276,+0.489 (+0.384 to +0.590),yes
+MAFALDA: Fallacy Detection (macro-F1),200,0.571,0.464,+0.108 (+0.004 to +0.211),yes
+MAFALDA: type ranked first,137,0.555,0.095,+0.460 (+0.372 to +0.540),yes
+MAFALDA: type in the top 3,137,0.774,0.263,+0.511 (+0.416 to +0.599),yes

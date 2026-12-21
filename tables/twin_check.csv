@@ -1,0 +1,5 @@
+index,SOM,Kev-4B,Kev-0.8B
+P(fallacy): fallacy scores higher,60% of 242 pairs,93% of 242 pairs,77% of 242 pairs
+P(fallacy): mean gap per card (Wilcoxon p),+0.043 (p = 0.017),+0.377 (p = 0.000),+0.124 (p = 0.000)
+P(own card): fallacy scores higher,59% of 187 pairs,76% of 187 pairs,49% of 187 pairs
+P(own card): mean gap per card (Wilcoxon p),+0.188 (p = 0.001),+0.161 (p = 0.000),-0.001 (p = 0.426)
