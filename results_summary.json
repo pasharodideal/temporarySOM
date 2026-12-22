@@ -1,5 +1,5 @@
 {
-  "frozen_on": "2026-12-22T00:42:43",
+  "frozen_on": "2026-12-22T07:53:06",
   "som": {
     "base_model": "microsoft/deberta-v3-base",
     "chosen_epoch": 5,
@@ -43,214 +43,214 @@
     "untyped_fallacy": 80
   },
   "scores_with_95ci": {
-    "SOM | Fallacy Detection \nTouché": [
+    "SOM | Fallacy Detection \nTouché \n": [
       0.7294343169962951,
       0.6733190702959273,
       0.7852178213100214
     ],
-    "SOM | Fallacy Classification \nTouché ": [
+    "SOM | Fallacy Classification \nTouché \n": [
       0.7654863704380528,
       0.6817177331478058,
       0.8340698072688469
     ],
-    "SOM | Fallacy Detection \nMAFALDA ": [
+    "SOM | Fallacy Detection \nMAFALDA \n": [
       0.5712058212058212,
       0.49869388057882547,
       0.645191986336524
     ],
-    "SOM | Fallacy Classification \nMAFALDA ": [
+    "SOM | Fallacy Classification \nMAFALDA \n": [
       0.5547445255474452,
       0.46715328467153283,
       0.635036496350365
     ],
-    "SOM | Fallacy Detection \nYAML set ": [
+    "SOM | Fallacy Detection \nYaml Fallacies \n": [
       0.399266862170088,
       0.35904255319148937,
       0.4461312999118092
     ],
-    "SOM | Fallacy Classification \nYAML set ": [
+    "SOM | Fallacy Classification \nYaml Fallacies \n": [
       0.4803921568627451,
       0.38235294117647056,
       0.5882352941176471
     ],
-    "NLI DeBERTa-v3 | Fallacy Detection \nTouché": [
+    "NLI DeBERTa-v3 | Fallacy Detection \nTouché \n": [
       0.354383788254756,
       0.3025354888725368,
       0.40441669460274887
     ],
-    "NLI DeBERTa-v3 | Fallacy Classification \nTouché ": [
+    "NLI DeBERTa-v3 | Fallacy Classification \nTouché \n": [
       0.33783330544166457,
       0.25818683060949665,
       0.3993716667421057
     ],
-    "NLI DeBERTa-v3 | Fallacy Detection \nMAFALDA ": [
+    "NLI DeBERTa-v3 | Fallacy Detection \nMAFALDA \n": [
       0.493224633689545,
       0.4273658830620856,
       0.5586844593884628
     ],
-    "NLI DeBERTa-v3 | Fallacy Classification \nMAFALDA ": [
+    "NLI DeBERTa-v3 | Fallacy Classification \nMAFALDA \n": [
       0.058394160583941604,
       0.021897810218978103,
       0.10218978102189781
     ],
-    "NLI DeBERTa-v3 | Fallacy Detection \nYAML set ": [
+    "NLI DeBERTa-v3 | Fallacy Detection \nYaml Fallacies \n": [
       0.6595847603568042,
       0.6008287138192502,
       0.7193176448028137
     ],
-    "NLI DeBERTa-v3 | Fallacy Classification \nYAML set ": [
+    "NLI DeBERTa-v3 | Fallacy Classification \nYaml Fallacies \n": [
       0.13725490196078433,
       0.0784313725490196,
       0.20588235294117646
     ],
-    "Kev-0.8B | Fallacy Detection \nTouché": [
+    "Kev-0.8B | Fallacy Detection \nTouché \n": [
       0.3609704641350211,
       0.3061845158726089,
       0.4160658821446552
     ],
-    "Kev-0.8B | Fallacy Classification \nTouché ": [
+    "Kev-0.8B | Fallacy Classification \nTouché \n": [
       0.27610239366532274,
       0.2029802955285692,
       0.338675335940882
     ],
-    "Kev-0.8B | Fallacy Detection \nMAFALDA ": [
+    "Kev-0.8B | Fallacy Detection \nMAFALDA \n": [
       0.46355839597337656,
       0.39946941007730885,
       0.5304685107686027
     ],
-    "Kev-0.8B | Fallacy Classification \nMAFALDA ": [
+    "Kev-0.8B | Fallacy Classification \nMAFALDA \n": [
       0.0948905109489051,
       0.051094890510948905,
       0.145985401459854
     ],
-    "Kev-0.8B | Fallacy Detection \nYAML set ": [
+    "Kev-0.8B | Fallacy Detection \nYaml Fallacies \n": [
       0.6615168539325842,
       0.5944990052545963,
       0.7211897298104195
     ],
-    "Kev-0.8B | Fallacy Classification \nYAML set ": [
+    "Kev-0.8B | Fallacy Classification \nYaml Fallacies \n": [
       0.21568627450980393,
       0.13725490196078433,
       0.29411764705882354
     ],
-    "Kev-4B | Fallacy Detection \nTouché": [
+    "Kev-4B | Fallacy Detection \nTouché \n": [
       0.5347678588737036,
       0.47470742256228843,
       0.5987993796929942
     ],
-    "Kev-4B | Fallacy Classification \nTouché ": [
+    "Kev-4B | Fallacy Classification \nTouché \n": [
       0.7306381204078572,
       0.6305243705070508,
       0.8052731108418691
     ],
-    "Kev-4B | Fallacy Detection \nMAFALDA ": [
+    "Kev-4B | Fallacy Detection \nMAFALDA \n": [
       0.730853195370675,
       0.6607986224993028,
       0.7994662260898742
     ],
-    "Kev-4B | Fallacy Classification \nMAFALDA ": [
+    "Kev-4B | Fallacy Classification \nMAFALDA \n": [
       0.46715328467153283,
       0.3795620437956204,
       0.5474452554744526
     ],
-    "Kev-4B | Fallacy Detection \nYAML set ": [
+    "Kev-4B | Fallacy Detection \nYaml Fallacies \n": [
       0.8736897274633124,
       0.8273988415169409,
       0.9140498611138601
     ],
-    "Kev-4B | Fallacy Classification \nYAML set ": [
+    "Kev-4B | Fallacy Classification \nYaml Fallacies \n": [
       0.7058823529411765,
       0.6078431372549019,
       0.7941176470588235
     ]
   },
   "paired_differences_som_minus_other": {
-    "NLI DeBERTa-v3 | Fallacy Detection \nTouché": [
+    "NLI DeBERTa-v3 | Fallacy Detection \nTouché \n": [
       0.3750505287415391,
       0.29616346751926675,
       0.4559122244878548
     ],
-    "NLI DeBERTa-v3 | Fallacy Classification \nTouché ": [
+    "NLI DeBERTa-v3 | Fallacy Classification \nTouché \n": [
       0.4276530649963882,
       0.3252212950293617,
       0.5267513175039968
     ],
-    "NLI DeBERTa-v3 | Fallacy Detection \nMAFALDA ": [
+    "NLI DeBERTa-v3 | Fallacy Detection \nMAFALDA \n": [
       0.0779811875162762,
       -0.023947863665402244,
       0.17846535772605732
     ],
-    "NLI DeBERTa-v3 | Fallacy Classification \nMAFALDA ": [
+    "NLI DeBERTa-v3 | Fallacy Classification \nMAFALDA \n": [
       0.49635036496350365,
       0.4012773722627737,
       0.5839416058394161
     ],
-    "NLI DeBERTa-v3 | Fallacy Detection \nYAML set ": [
+    "NLI DeBERTa-v3 | Fallacy Detection \nYaml Fallacies \n": [
       -0.26031789818671625,
       -0.32916560168805453,
       -0.18715404041569653
     ],
-    "NLI DeBERTa-v3 | Fallacy Classification \nYAML set ": [
+    "NLI DeBERTa-v3 | Fallacy Classification \nYaml Fallacies \n": [
       0.3431372549019608,
       0.23529411764705882,
       0.4607843137254901
     ],
-    "Kev-0.8B | Fallacy Detection \nTouché": [
+    "Kev-0.8B | Fallacy Detection \nTouché \n": [
       0.36846385286127403,
       0.2955428025883396,
       0.44071986183573086
     ],
-    "Kev-0.8B | Fallacy Classification \nTouché ": [
+    "Kev-0.8B | Fallacy Classification \nTouché \n": [
       0.48938397677273004,
       0.3835109002801875,
       0.5785227781842557
     ],
-    "Kev-0.8B | Fallacy Detection \nMAFALDA ": [
+    "Kev-0.8B | Fallacy Detection \nMAFALDA \n": [
       0.10764742523244464,
       0.01023569609894589,
       0.20318184632290082
     ],
-    "Kev-0.8B | Fallacy Classification \nMAFALDA ": [
+    "Kev-0.8B | Fallacy Classification \nMAFALDA \n": [
       0.45985401459854014,
       0.3722627737226277,
       0.5547445255474452
     ],
-    "Kev-0.8B | Fallacy Detection \nYAML set ": [
+    "Kev-0.8B | Fallacy Detection \nYaml Fallacies \n": [
       -0.2622499917624962,
       -0.328926812412375,
       -0.1896035096766856
     ],
-    "Kev-0.8B | Fallacy Classification \nYAML set ": [
+    "Kev-0.8B | Fallacy Classification \nYaml Fallacies \n": [
       0.2647058823529412,
       0.14705882352941174,
       0.37279411764705866
     ],
-    "Kev-4B | Fallacy Detection \nTouché": [
+    "Kev-4B | Fallacy Detection \nTouché \n": [
       0.19466645812259153,
       0.1152377029377615,
       0.2873758304430688
     ],
-    "Kev-4B | Fallacy Classification \nTouché ": [
+    "Kev-4B | Fallacy Classification \nTouché \n": [
       0.03484825003019554,
       -0.04948949648959506,
       0.11893776131079686
     ],
-    "Kev-4B | Fallacy Detection \nMAFALDA ": [
+    "Kev-4B | Fallacy Detection \nMAFALDA \n": [
       -0.15964737416485375,
       -0.2561064183941471,
       -0.053717897482221326
     ],
-    "Kev-4B | Fallacy Classification \nMAFALDA ": [
+    "Kev-4B | Fallacy Classification \nMAFALDA \n": [
       0.08759124087591241,
       -0.0072992700729926936,
       0.1970802919708029
     ],
-    "Kev-4B | Fallacy Detection \nYAML set ": [
+    "Kev-4B | Fallacy Detection \nYaml Fallacies \n": [
       -0.4744228652932244,
       -0.530674919020828,
       -0.41173019174989683
     ],
-    "Kev-4B | Fallacy Classification \nYAML set ": [
+    "Kev-4B | Fallacy Classification \nYaml Fallacies \n": [
       -0.2254901960784314,
       -0.33333333333333337,
       -0.12745098039215685
