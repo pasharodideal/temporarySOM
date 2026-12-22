@@ -28,7 +28,7 @@ A fine-tuned DeBERTa-v3-base that detects fallacies in a text and names their ty
 `sets.ipynb` → `pairs.ipynb` → `train_som.py` → `score_*.py` → `evaluate.ipynb`
 ## Trained model
 
-Download `som-model-v1.zip` from the [v1.0 release](https://github.com/pasharodideal/temporarySOM/releases/tag/v1.0) and unzip it into `results/som/epoch-5/`, so the folder reads `results/som/epoch-5/model/`. The answer options (cards) are in `choices/options.json`; the temperatures and thresholds are in `results_summary.json`.
+Download `som-model-v1.zip` from the [v1 release](https://github.com/pasharodideal/temporarySOM/releases/tag/v1) and unzip it into `results/som/epoch-5/`, so the folder reads `results/som/epoch-5/model/`. The answer options (cards) are in `choices/options.json`; the temperatures and thresholds are in `results_summary.json`.
 
 ## Third-party data
 
