@@ -1,0 +1,11 @@
+true type,ranked first,texts,reverse also seen
+ad_hominem,red_herring,5,1
+appeal_to_emotion,red_herring,4,1
+converse_accident,red_herring,4,2
+ad_hominem,appeal_to_authority,3,1
+converse_accident,bandwagon,3,1
+converse_accident,ad_hominem,3,2
+irrelevant_conclusion,circular_reasoning,3,0
+misrepresentation,cherry_picking,3,0
+ad_hominem,converse_accident,2,3
+division,undistributed_middle,2,0
