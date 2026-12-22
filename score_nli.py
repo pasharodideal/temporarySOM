@@ -10,7 +10,7 @@ from transformers import AutoModelForMultipleChoice, AutoModelForSequenceClassif
 
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
 
-BASE = Path.home() / "somlogic"
+BASE = Path(__file__).resolve().parent
 SOM_DIR = BASE / "results" / "som" / "epoch-5" / "model"
 NLI_NAME = "MoritzLaurer/deberta-v3-base-zeroshot-v2.0"
 OUT = BASE / "results" / "baselines"

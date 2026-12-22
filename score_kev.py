@@ -6,7 +6,7 @@ import httpx
 import numpy as np
 import pandas as pd
 
-BASE = Path.home() / "somlogic"
+BASE = Path(__file__).resolve().parent
 OUT = BASE / "results" / "baselines" / "kev"
 SERVER = "http://127.0.0.1:8009"
 TIMED_TEXTS = 100

@@ -10,7 +10,7 @@ from transformers import AutoModelForMultipleChoice, AutoTokenizer
 
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
 
-BASE = Path.home() / "somlogic"
+BASE = Path(__file__).resolve().parent
 MODEL_DIR = BASE / "results" / "som" / "epoch-5" / "model"
 OUT = BASE / "results" / "som" / "test"
 MAX_LEN = 512

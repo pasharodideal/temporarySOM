@@ -19,7 +19,7 @@ parser.add_argument("--micro", type=int, default=8)
 parser.add_argument("--accum", type=int, default=4)
 args = parser.parse_args()
 
-BASE = Path.home() / "somlogic"
+BASE = Path(__file__).resolve().parent
 CHOICES = BASE / "choices"
 RESULTS = BASE / "results" / ("test" if args.test else "som")
 MODEL = "microsoft/deberta-v3-base"

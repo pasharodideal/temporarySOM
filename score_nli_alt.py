@@ -10,7 +10,7 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
 
-BASE = Path.home() / "somlogic"
+BASE = Path(__file__).resolve().parent
 NLI_NAME = "MoritzLaurer/deberta-v3-base-zeroshot-v2.0"
 OUT = BASE / "results" / "baselines" / "nli"
 MAX_LEN = 512
